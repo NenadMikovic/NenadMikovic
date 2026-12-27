@@ -31,6 +31,7 @@ The code is private. [The portfolio](https://nenadmikovic.com/#stellaris) has th
 ## Other work
 
 - **[NeuroForge AI](https://github.com/NenadMikovic/neuroforge_ai)**, open source. Build agents and see what they did: which tools they called, what they retrieved, and where they failed. Runs on local models through Ollama.
+- **[Visitor ID showcase](https://github.com/NenadMikovic/visitorID_showcase)**, open source. Recognises a returning browser without cookies, and shows where the technique fails.
 - **Boban Comerc ERP**, since 2018. The system a logistics company uses to take orders, plan trucks, confirm deliveries and issue invoices. It replaced a legacy monolith.
 
 ## What I work with
